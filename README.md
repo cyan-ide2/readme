@@ -16,7 +16,7 @@ Subham Dey
 
 
 $ cat current_focus.txt
-- Microservice & REST integrations (Lam Research)
+- Microservice & REST integrations 
 - CI/CD build automation & QA test frameworks
 - Multimodal Vision-Language-Action (VLA) robotics
 - Dynamic control simulations & GPS-denied autonomous flight
