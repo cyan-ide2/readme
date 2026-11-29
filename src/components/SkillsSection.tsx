@@ -70,7 +70,7 @@ export default function SkillsSection() {
         >
           <span className="text-accent font-mono text-sm tracking-wider uppercase">Capabilities</span>
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-1 flex items-center">
-            <span className="text-accent mr-3">05.</span> Technical Skills
+            <span className="text-accent mr-3">04.</span> Technical Skills
           </h2>
           <div className="mt-4 h-px bg-surface-hover w-full max-w-md"></div>
         </motion.div>

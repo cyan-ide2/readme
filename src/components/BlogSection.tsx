@@ -15,7 +15,7 @@ export default function BlogSection() {
         <div className="mb-14">
           <span className="text-accent font-mono text-sm tracking-wider uppercase">Deep Dives</span>
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-1 flex items-center">
-            <span className="text-accent mr-3">07.</span> Writing & Research
+            <span className="text-accent mr-3">05.</span> Writing & Research
           </h2>
           <div className="mt-4 h-px bg-surface-hover w-full max-w-md"></div>
         </div>

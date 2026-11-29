@@ -10,8 +10,6 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const stats = [
   { value: "50+", label: "REST Endpoints Integrated" },
   { value: "62.5%", label: "Build Pipeline Speedup" },
-  { value: "Top 10", label: "Lam Robotics Challenge '25" },
-  { value: "IRoC-U", label: "ISRO Challenge Contender" },
 ];
 
 export default function HeroSection() {
@@ -47,17 +45,6 @@ export default function HeroSection() {
           <h1 className="text-5xl sm:text-7xl lg:text-8xl font-black tracking-tight text-foreground mb-4">
             Subham Dey
           </h1>
-        </motion.div>
-
-        {/* Subtitle */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-        >
-          <h2 className="text-2xl sm:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-muted via-foreground to-accent mb-6 max-w-3xl">
-            Software Engineer & Robotics Practitioner
-          </h2>
         </motion.div>
 
         {/* Summary Description */}
@@ -114,7 +101,7 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.5 }}
-          className="mt-14 w-full grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl pt-6 border-t border-surface-hover/70"
+          className="mt-14 w-full grid grid-cols-2 gap-4 max-w-4xl pt-6 border-t border-surface-hover/70"
         >
           {stats.map((s, idx) => (
             <div key={idx} className="p-3 sm:p-4 rounded-xl bg-surface/50 border border-surface-hover/50 text-center">

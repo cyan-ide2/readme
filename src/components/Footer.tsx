@@ -20,9 +20,6 @@ export default function Footer() {
             >
               <span className="text-accent">{"<"}</span>subham.dey<span className="text-accent">{"/>"}</span>
             </Link>
-            <p className="text-xs text-muted mt-1">
-              Software Engineer & Robotics Practitioner • Bengaluru, India
-            </p>
           </div>
 
           <div className="flex items-center gap-6 text-sm text-muted">

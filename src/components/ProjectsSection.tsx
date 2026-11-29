@@ -109,7 +109,7 @@ export default function ProjectsSection() {
         >
           <span className="text-accent font-mono text-sm tracking-wider uppercase">Portfolio Work</span>
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground mt-1 flex items-center">
-            <span className="text-accent mr-3">04.</span> Featured Projects
+            <span className="text-accent mr-3">03.</span> Featured Projects
           </h2>
           <div className="mt-4 h-px bg-surface-hover w-full max-w-md"></div>
         </motion.div>

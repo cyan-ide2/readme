@@ -11,7 +11,6 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const navLinks = [
   { name: "About", href: "#about" },
   { name: "Experience", href: "#experience" },
-  { name: "Achievements", href: "#achievements" },
   { name: "Projects", href: "#projects" },
   { name: "Skills", href: "#skills" },
   { name: "Posts", href: "#posts" },
