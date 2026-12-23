@@ -14,7 +14,7 @@ section{border-top:1px solid #323638;margin-top:38px;padding-top:26px}
 h2{font-size:29px;letter-spacing:-.035em;font-weight:600;line-height:1.3}
 .row span,figcaption span,article span{color:#a6afb7;font-size:14px}
 section p{margin:8px 0 20px;max-width:760px}
-.media{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.media{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 button,a{cursor:pointer;background:none;border:none;font:inherit;padding:0;color:#81dce6;text-decoration:none}
 a:hover,button:hover{text-decoration:underline}
 figure button{display:block;position:relative;width:100%;overflow:hidden;border-radius:6px;background:#25282b}
@@ -29,7 +29,8 @@ section+section{margin-top:30px}article{padding:16px 0;border-bottom:1px solid #
 article div{display:flex;gap:22px;font-size:15px}
 dialog{width:min(960px,96vw);padding:16px;background:#17191c;border:1px solid #444;border-radius:8px}
 dialog::backdrop{background:#000c}video{display:block;margin:14px auto 0;width:100%;max-height:74vh;background:black}
-@media(max-width:720px){main{padding:32px 0}.media{grid-template-columns:1fr;gap:24px}article,.row{align-items:flex-start;flex-direction:column;gap:6px}summary span{display:block;float:none;margin-left:19px}header p{font-size:16px}section{margin-top:26px}}
+@media(max-width:980px){.media{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){main{padding:32px 0}.media{grid-template-columns:1fr;gap:24px}article,.row{align-items:flex-start;flex-direction:column;gap:6px}summary span{display:block;float:none;margin-left:19px}header p{font-size:16px}section{margin-top:26px}}
 </style>
 <main>
 <header>
@@ -38,11 +39,12 @@ dialog::backdrop{background:#000c}video{display:block;margin:14px auto 0;width:1
 <p>I work on robotic manipulation, perception and control. I’m a final-year CSE student at PES University and a former software engineering intern at Lam Research.</p>
 </header>
 <section>
-<div class="row"><h2>Mobile arm and line follower</h2><span>4 min 20 sec run</span></div>
-<p>The mobile arm picks up objects while a second robot follows a marked track. When the arm shook at full reach, we added rubber bands to help the shoulder servo lift the load.</p>
+<div class="row"><h2>Mobile manipulation</h2><span>4 min 20 sec run</span></div>
+<p>The mobile arm uses a 3D-printed gripper to pick up objects. Its omnidirectional base can move sideways without turning. When the arm shook at full reach, we added rubber bands to help the shoulder servo lift the load.</p>
 <div class="media">
-<figure><button aria-label="Play bottle pickup" data-file="pickup"><img style="object-position:50% 59%" src="media/arm.jpg" alt="The gripper lifting a bottle"><time>▶ 0:27</time></button><figcaption>Bottle pickup <span>Hardware</span></figcaption></figure>
-<figure><button aria-label="Play line follower" data-file="line-following"><img style="object-position:50% 63%" src="media/track.jpg" alt="Line follower turning on the black track"><time>▶ 0:48</time></button><figcaption>Line following <span>Hardware</span></figcaption></figure>
+<figure><button aria-label="Play bottle pickup" data-file="bottle"><img style="object-position:50% 59%" src="media/arm.jpg" alt="The gripper lifting a bottle"><time>▶ 0:20</time></button><figcaption>Bottle pickup <span>Hardware</span></figcaption></figure>
+<figure><button aria-label="Play arena run at double speed" data-file="arena"><img src="media/arena.jpg" alt="Overhead view of robots on the arena course"><time>▶ 2:46</time></button><figcaption>Arena run <span>2× speed</span></figcaption></figure>
+<figure><button aria-label="Play omnidirectional base demo" data-file="base"><img style="object-position:50% 54%" src="media/base.jpg" alt="Mobile base with Mecanum wheels"><time>▶ 0:21</time></button><figcaption>Omnidirectional base</figcaption></figure>
 <figure><button aria-label="Play arena simulation" data-file="simulation"><img src="media/simulation.jpg" alt="Simulated robot with a green object in its gripper"><time>▶ 1:01</time></button><figcaption>Mobile arm <span>Simulation</span></figcaption></figure>
 </div>
 <details><summary>View engineering report <span>PDF &nbsp; · &nbsp; 8 pages</span></summary>
