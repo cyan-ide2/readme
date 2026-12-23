@@ -26,6 +26,7 @@ details{margin-top:25px;background:#1a1d20;border-radius:6px;padding:14px 18px}
 summary{cursor:pointer}summary span{float:right;font-size:14px;color:#b7bdc4}
 details p{margin:14px 0}object{width:100%;height:75vh;margin-top:14px}
 section+section{margin-top:30px}article{padding:16px 0;border-bottom:1px solid #292d30}
+.resume-footer{display:flex;justify-content:flex-end;margin-top:22px}.resume-button{display:inline-block;padding:7px 11px;border:1px solid #81dce6;border-radius:5px;font-size:13px;line-height:1.2}
 article div{display:flex;gap:22px;font-size:15px}
 dialog{width:min(960px,96vw);padding:16px;background:#17191c;border:1px solid #444;border-radius:8px}
 dialog::backdrop{background:#000c}video{display:block;margin:14px auto 0;width:100%;max-height:74vh;background:black}
@@ -37,7 +38,6 @@ dialog::backdrop{background:#000c}video{display:block;margin:14px auto 0;width:1
 <small>Robotics &nbsp; / &nbsp; Bengaluru, India</small>
 <h1>Subham Dey</h1>
 <p>I work on robotic manipulation, perception and control. I’m a final-year CSE student at PES University and a former software engineering intern at Lam Research.</p>
-<p><a href="resume.html">View resume ↗</a></p>
 </header>
 <section>
 <div class="row"><h2>Mobile manipulation</h2></div>
@@ -58,7 +58,7 @@ dialog::backdrop{background:#000c}video{display:block;margin:14px auto 0;width:1
 <article>Control Algorithms<div><a href="https://github.com/cyan-ide7/control_algorithms">Code ↗</a><a href="https://cyan-ide7.github.io/control_algorithms/">Simulator ↗</a></div></article>
 <article>VLA Arm<div><a href="https://github.com/cyan-ide7/vla_arm">Code ↗</a><a href="https://www.youtube.com/watch?v=eMsCmyZP-U8">Demo ↗</a></div></article>
 <article>Construction SF<div><a href="https://github.com/cyan-ide7/construction_sf">Code ↗</a></div></article>
-</section></main>
+</section><footer class="resume-footer"><a class="resume-button" href="resume.html">View resume ↗</a></footer></main>
 <dialog aria-label="Project video"><div class="row"><strong></strong><button onclick="this.closest('dialog').close()">Close ×</button></div><video controls playsinline muted></video></dialog>
 <script>
 const report=document.querySelector('details');
