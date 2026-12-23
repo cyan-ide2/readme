@@ -1,72 +1,73 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#09090b">
-  <meta name="description" content="Robotics and software projects by Subham Dey, a PES University CSE student and Lam Research intern.">
-  <title>Subham Dey | Robotics Projects</title>
-  <style>
-    :root{color-scheme:dark;--bg:#09090b;--panel:#14161a;--line:#262b31;--ink:#f4f7fa;--muted:#a3adb8;--cyan:#22d3ee;--cyan-dark:#0e7490}
-    *{box-sizing:border-box}
-    body{margin:0;background:radial-gradient(ellipse at 50% -18%,#0e749033,transparent 48%),var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-    main{width:min(960px,calc(100% - 36px));margin:0 auto;padding:72px 0 48px}
-    .topline{display:flex;align-items:center;gap:10px;color:var(--muted);font:12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase}
-    .dot{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 14px #34d39988}
-    h1{font-size:clamp(2.5rem,7vw,4.6rem);line-height:1.05;letter-spacing:-.055em;margin:20px 0 16px}
-    h1 span{color:var(--cyan)}
-    .intro{max-width:700px;color:var(--muted);font-size:clamp(1rem,2vw,1.15rem);margin:0}
-    .intro strong{color:var(--ink);font-weight:600}
-    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:54px 0 18px;padding-bottom:13px;border-bottom:1px solid var(--line)}
-    h2{font-size:1.1rem;margin:0;letter-spacing:.01em}
-    .section-head span{font:12px ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--muted)}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-    article{min-height:155px;background:linear-gradient(145deg,#181b20,var(--panel));border:1px solid var(--line);border-radius:15px;padding:21px;transition:transform .18s ease,border-color .18s ease,background .18s ease}
-    article:hover{transform:translateY(-3px);border-color:#22d3ee66;background:#171c21}
-    .category{font:11px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan)}
-    h3{font-size:1.08rem;margin:8px 0 7px;letter-spacing:-.015em}
-    p{margin:0;color:var(--muted);font-size:.92rem}
-    .links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:17px}
-    a{color:#67e8f9;font-size:.88rem;font-weight:650;text-decoration:none}
-    a:hover{color:#cffafe;text-decoration:underline;text-underline-offset:4px}
-    footer{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;color:var(--muted);font-size:.85rem}
-    @media(max-width:640px){main{padding-top:48px}.grid{grid-template-columns:1fr}.section-head{margin-top:40px}article{min-height:auto}}
-    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-  </style>
-</head>
-<body>
-  <main>
-    <header>
-      <div class="topline"><span class="dot" aria-hidden="true"></span> Robotics · Manipulation · Control</div>
-      <h1>Hi, I’m <span>Subham Dey.</span></h1>
-      <p class="intro">I’m a final-year B.Tech CSE student at <strong>PES University, Bengaluru</strong>, and a former Software Engineering Intern at <strong>Lam Research</strong>. I’ve worked on robotic manipulation pipelines, perception modules, and ROS / ROS 2 simulations, and I’m excited to help bring robotics into real-world warehouse automation.</p>
-    </header>
-
-    <div class="section-head"><h2>Selected projects</h2><span>CODE &amp; DEMOS</span></div>
-    <section class="grid" aria-label="Selected robotics projects">
-      <article>
-        <div class="category">Robotics project</div><h3>Construction SF</h3>
-        <p>Project source code and implementation.</p>
-        <div class="links"><a href="https://github.com/cyan-ide7/construction_sf" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a></div>
-      </article>
-      <article>
-        <div class="category">Vision · Language · Action</div><h3>GPS-Denied Drone Following</h3>
-        <p>A drone following project designed to operate without GPS, using perception to track and follow a target.</p>
-        <div class="links"><a href="https://github.com/cyan-ide7/vla_d" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a><a href="https://drive.google.com/file/d/1NY23dmds4iPxmthH8CgGZqEeP7CM484v/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo ↗</a></div>
-      </article>
-      <article>
-        <div class="category">Control systems</div><h3>Control Algorithms</h3>
-        <p>Interactive Three.js simulations for control systems and dynamic behavior.</p>
-        <div class="links"><a href="https://github.com/cyan-ide7/control_algorithms" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a><a href="https://cyan-ide7.github.io/control_algorithms/" target="_blank" rel="noopener noreferrer">Open live simulator ↗</a></div>
-      </article>
-      <article>
-        <div class="category">Robotic manipulation</div><h3>VLA Arm</h3>
-        <p>Robotic arm project with a video demonstration of the system.</p>
-        <div class="links"><a href="https://github.com/cyan-ide7/vla_arm" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a><a href="https://www.youtube.com/watch?v=eMsCmyZP-U8" target="_blank" rel="noopener noreferrer">Watch demo ↗</a></div>
-      </article>
-    </section>
-    <footer>Subham Dey · PES University · Bengaluru</footer>
-  </main>
-</body>
-</html>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subham Dey — Robotics Portfolio</title>
+<style>
+*{box-sizing:border-box}body{background:#101214;color:#f3f4f6;margin:0;font:16px/1.55 "Segoe UI",sans-serif;color-scheme:dark}
+main{width:min(984px,90%);margin:auto;padding:54px 0}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(42px,5vw,60px);line-height:1.15;letter-spacing:-.055em;font-weight:600;margin:10px 0 14px}
+p{color:#b7bdc4;max-width:680px}header p{font-size:18px}
+small,time{font:12px/1.5 Consolas,monospace;letter-spacing:.09em;text-transform:uppercase;color:#79dce6}
+section{border-top:1px solid #323638;margin-top:38px;padding-top:26px}
+.row,article,figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h2{font-size:29px;letter-spacing:-.035em;font-weight:600;line-height:1.3}
+.row span,figcaption span,article span{color:#a6afb7;font-size:14px}
+section p{margin:8px 0 20px;max-width:760px}
+.media{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+button,a{cursor:pointer;background:none;border:none;font:inherit;padding:0;color:#81dce6;text-decoration:none}
+a:hover,button:hover{text-decoration:underline}
+figure button{display:block;position:relative;width:100%;overflow:hidden;border-radius:6px;background:#25282b}
+figure button:hover{outline:2px solid #81dce6}
+img{display:block;width:100%;aspect-ratio:1.36;object-fit:cover}
+time{position:absolute;bottom:10px;right:10px;padding:4px 8px;color:white;background:#101214e8;border-radius:4px;letter-spacing:0}
+figcaption{margin-top:9px;font-weight:600}figcaption span{font-weight:400}
+details{margin-top:25px;background:#1a1d20;border-radius:6px;padding:14px 18px}
+summary{cursor:pointer}summary span{float:right;font-size:14px;color:#b7bdc4}
+details p{margin:14px 0}object{width:100%;height:75vh;margin-top:14px}
+section+section{margin-top:30px}article{padding:16px 0;border-bottom:1px solid #292d30}
+article div{display:flex;gap:22px;font-size:15px}
+dialog{width:min(960px,96vw);padding:16px;background:#17191c;border:1px solid #444;border-radius:8px}
+dialog::backdrop{background:#000c}video{display:block;margin:14px auto 0;width:100%;max-height:74vh;background:black}
+@media(max-width:720px){main{padding:32px 0}.media{grid-template-columns:1fr;gap:24px}article,.row{align-items:flex-start;flex-direction:column;gap:6px}summary span{display:block;float:none;margin-left:19px}header p{font-size:16px}section{margin-top:26px}}
+</style>
+<main>
+<header>
+<small>Robotics &nbsp; / &nbsp; Bengaluru, India</small>
+<h1>Subham Dey</h1>
+<p>I work on robotic manipulation, perception and control. I’m a final-year CSE student at PES University and a former software engineering intern at Lam Research.</p>
+</header>
+<section>
+<div class="row"><h2>Mobile arm and line follower</h2><span>4 min 20 sec run</span></div>
+<p>The mobile arm picks up objects while a second robot follows a marked track. When the arm shook at full reach, we added rubber bands to help the shoulder servo lift the load.</p>
+<div class="media">
+<figure><button aria-label="Play bottle pickup" data-file="pickup"><img style="object-position:50% 59%" src="media/arm.jpg" alt="The gripper lifting a bottle"><time>▶ 0:27</time></button><figcaption>Bottle pickup <span>Hardware</span></figcaption></figure>
+<figure><button aria-label="Play line follower" data-file="line-following"><img style="object-position:50% 63%" src="media/track.jpg" alt="Line follower turning on the black track"><time>▶ 0:48</time></button><figcaption>Line following <span>Hardware</span></figcaption></figure>
+<figure><button aria-label="Play arena simulation" data-file="simulation"><img src="media/simulation.jpg" alt="Simulated robot with a green object in its gripper"><time>▶ 1:01</time></button><figcaption>Mobile arm <span>Simulation</span></figcaption></figure>
+</div>
+<details><summary>View engineering report <span>PDF &nbsp; · &nbsp; 8 pages</span></summary>
+<p>See the gripper design on page 4, the control interface on page 6 and the fixes we tested on page 7.</p>
+<a target="_blank" rel="noopener" href="media/engineering-report.pdf">Open PDF in a new tab ↗</a>
+<object type="application/pdf" data-src="media/engineering-report.pdf#view=FitH">Use the link above to read the report.</object></details>
+</section>
+<section><h2>Other projects</h2>
+<article>GPS-Denied Drone Following<div><a href="https://github.com/cyan-ide7/vla_d">Code ↗</a><a href="https://drive.google.com/file/d/1NY23dmds4iPxmthH8CgGZqEeP7CM484v/view?usp=sharing">Demo ↗</a></div></article>
+<article>Control Algorithms<div><a href="https://github.com/cyan-ide7/control_algorithms">Code ↗</a><a href="https://cyan-ide7.github.io/control_algorithms/">Simulator ↗</a></div></article>
+<article>VLA Arm<div><a href="https://github.com/cyan-ide7/vla_arm">Code ↗</a><a href="https://www.youtube.com/watch?v=eMsCmyZP-U8">Demo ↗</a></div></article>
+<article>Construction SF<div><a href="https://github.com/cyan-ide7/construction_sf">Code ↗</a></div></article>
+</section></main>
+<dialog aria-label="Project video"><div class="row"><strong></strong><button onclick="this.closest('dialog').close()">Close ×</button></div><video controls playsinline muted></video></dialog>
+<script>
+const report=document.querySelector('details');
+report.addEventListener('toggle',()=>{
+ const pdf=report.querySelector('object');
+ if(report.open && !pdf.hasAttribute('data')) pdf.data=pdf.dataset.src;
+});
+const box=document.querySelector('dialog'),player=box.querySelector('video');
+document.querySelectorAll('figure button').forEach(btn=>btn.onclick=()=>{
+ box.querySelector('strong').textContent=btn.nextElementSibling.innerText;
+ player.src='media/'+btn.dataset.file+'.mp4';
+ box.showModal();player.play().catch(()=>{});
+});
+box.onclose=()=>player.pause();
+</script></html>
