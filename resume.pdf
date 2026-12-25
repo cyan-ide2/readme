@@ -1,152 +1,656 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 6 0 R
+/Producer (pypdf)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 4 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/cyan-ide7)
->> /Border [ 0 0 0 ] /Rect [ 241.5672 769.2233 268.3304 779.5433 ] /Subtype /Link /Type /Annot
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R ]
+/Contents 15 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 16 0 R
+/F1-0 17 0 R
+/F2 18 0 R
+/F2-0 19 0 R
+/F3 20 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://linkedin.com/in/subhamdey33)
->> /Border [ 0 0 0 ] /Rect [ 273.112 769.2233 305.62 779.5433 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057cyan\055ide7)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 241.5672 769.2233 268.3304 779.5433 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 6 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057linkedin\056com\057in\057subhamdey33)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 273.112 769.2233 305.62 779.5433 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/cyan-ide7/PariSeba)
->> /Border [ 0 0 0 ] /Rect [ 45.68504 531.5933 117.261 542.7933 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057cyan\055ide7\057PariSeba)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 45.68504 531.5933 117.261 542.7933 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/cyan-ide7/vla_d)
->> /Border [ 0 0 0 ] /Rect [ 54.18404 392.5433 75.69404 403.3433 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057cyan\055ide7\057vla\137d)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 54.18404 392.5433 75.69404 403.3433 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://drive.google.com/file/d/1NY23dmds4iPxmthH8CgGZqEeP7CM484v/view?usp=sharing)
->> /Border [ 0 0 0 ] /Rect [ 80.69804 392.5433 103.207 403.3433 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057drive\056google\056com\057file\057d\0571NY23dmds4iPxmthH8CgGZqEeP7CM484v\057view\077usp\075sharing)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 80.69804 392.5433 103.207 403.3433 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/cyan-ide7/control_algorithms)
->> /Border [ 0 0 0 ] /Rect [ 54.18404 328.4433 75.69404 339.2433 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057cyan\055ide7\057control\137algorithms)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 54.18404 328.4433 75.69404 339.2433 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://cyan-ide7.github.io/control_algorithms/)
->> /Border [ 0 0 0 ] /Rect [ 80.69804 328.4433 117.202 339.2433 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057cyan\055ide7\056github\056io\057control\137algorithms\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 80.69804 328.4433 117.202 339.2433 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/cyan-ide7/vla_arm)
->> /Border [ 0 0 0 ] /Rect [ 54.18404 266.1433 75.69404 276.9433 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057cyan\055ide7\057vla\137arm)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 54.18404 266.1433 75.69404 276.9433 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.youtube.com/watch?v=eMsCmyZP-U8)
->> /Border [ 0 0 0 ] /Rect [ 80.69804 266.1433 103.207 276.9433 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056youtube\056com\057watch\077v\075eMsCmyZP\055U8)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 80.69804 266.1433 103.207 276.9433 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 14 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R ] /Contents 18 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 17 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057ros\055controls\057realtime\137tools\057pull\057677)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 158.0042 79 189.9104 89 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 15 0 obj
 <<
-/PageMode /UseNone /Pages 17 0 R /Type /Catalog
+/Length 9742
 >>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 45.68504 782.5433 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 2 Tm /F2 23 Tf 25 TL (SUBHAM DEY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 768.8433 cm
+q
+.090196 .411765 .666667 RG
+n 195.8822 1.025 m 222.6454 1.025 l S
+n 227.427 1.025 m 259.935 1.025 l S
+BT 1 0 0 1 0 2.1 Tm 10.7 TL /F1 8.6 Tf .317647 .352941 .396078 rg (+91-9606006563, subhamdey228540@gmail.com, ) Tj .090196 .411765 .666667 rg (GitHub) Tj .317647 .352941 .396078 rg (, ) Tj .090196 .411765 .666667 rg (LinkedIn) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 753.6433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 0 2 Tm /F1 9.2 Tf 11.2 TL (Bengaluru, India) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 733.6433 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 730.0433 cm
+q
+.6 w
+1 J
+.658824 .72549 .788235 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 716.8433 cm
+q
+BT 1 0 0 1 0 2 Tm 11.2 TL /F2 9.2 Tf .12549 .14902 .176471 rg (Software Engineering Intern, Lam Research) Tj /F1 9.2 Tf ( \227 Bengaluru, India) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 703.7433 cm
+q
+.317647 .352941 .396078 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.7 Tf 10.3 TL (Jun 2026\226Present) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 680.2433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 13 Tm /F1 9 Tf 11 TL -7 0 Td (- Built REST integrations across 50+ internal and cloud endpoints to synchronize services across legacy platforms and) Tj T* 7 0 Td (modern infrastructure.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 656.4433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 13 Tm /F1 9 Tf 11 TL -7 0 Td -0.089892 Tw (- Developed Jira/IPLM workflow synchronization and PostgreSQL-backed Power BI monitoring to improve visibility into system) Tj T* 0 Tw 7 0 Td (and ticket status.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 643.6433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 2 Tm /F1 9 Tf 11 TL -7 0 Td (- Reduced product build automation time from 8 hours to 3 hours \(62.5%\).) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 630.6433 cm
+q
+BT 1 0 0 1 0 2 Tm 11.2 TL /F2 9.2 Tf .12549 .14902 .176471 rg (Data Analytics Intern, Infotact Solutions) Tj /F1 9.2 Tf ( \227 Bengaluru, India) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 617.5433 cm
+q
+.317647 .352941 .396078 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.7 Tf 10.3 TL (May 2025\226Jun 2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 594.0433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 13 Tm /F1 9 Tf 11 TL -7 0 Td (- Built a Python pipeline for notification delivery and PostgreSQL data extraction through REST APIs; integrated Jenkins) Tj T* 7 0 Td (checks for build verification.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 581.2433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 2 Tm /F1 9 Tf 11 TL -7 0 Td (- Developed a LangChain workflow to classify and route technical support requests.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 561.2433 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 557.6433 cm
+q
+.6 w
+1 J
+.658824 .72549 .788235 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 543.4433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 0 1.8 Tm /F2 9.4 Tf 11.2 TL (PariSeba \227 Procto Mockup) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 530.7433 cm
+q
+.090196 .411765 .666667 rg
+.090196 .411765 .666667 RG
+n 0 .85 m 71.576 .85 l S
+BT 1 0 0 1 0 2 Tm /F1 9.2 Tf 11.2 TL (GitHub repository) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 516.9433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 2 Tm /F1 9 Tf 11 TL -7 0 Td (- Built a mockup version of Procto.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 502.7433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 0 1.8 Tm /F2 9.4 Tf 11.2 TL (Lam Research Robotics Challenge 2025 \227 Arena Control and Verification) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 490.9433 cm
+q
+.317647 .352941 .396078 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.7 Tf 10.3 TL (Top 10 finalist among 7,000+ applicants | STM32, ROS, QNX, PID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 467.4433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 13 Tm /F1 9 Tf 11 TL -7 0 Td (- Built an event-driven arena controller coordinating IR gates, relay-driven dispensing, load-cell feedback, and LED/TFT) Tj T* 7 0 Td (status.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 443.6433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 13 Tm /F1 9 Tf 11 TL -7 0 Td (- Integrated ROS robot coordination with a QNX real-time control layer; added event latching, timeout/reset handling, anomaly) Tj T* 7 0 Td (checks, and fault recovery.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 429.4433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 0 1.8 Tm /F2 9.4 Tf 11.2 TL (GPS-Denied Drone Following) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 417.6433 cm
+q
+BT 1 0 0 1 0 1.6 Tm 10.3 TL /F3 8.7 Tf .317647 .352941 .396078 rg (Computer vision, D) Tj (lite, ros2, px4*) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 405.1433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 2 Tm /F1 9 Tf 11 TL -7 0 Td (- Developed vision-guided modules for drone following and precision landing in GPS-denied environments.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 392.3433 cm
+q
+.090196 .411765 .666667 RG
+n 8.499 .875 m 30.009 .875 l S
+n 35.013 .875 m 57.522 .875 l S
+BT 1 0 0 1 10 2 Tm -7 0 Td 11 TL /F1 9 Tf .12549 .14902 .176471 rg (- ) Tj .090196 .411765 .666667 rg (Code) Tj .12549 .14902 .176471 rg (, ) Tj .090196 .411765 .666667 rg (demo) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 378.1433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 0 1.8 Tm /F2 9.4 Tf 11.2 TL (Control Algorithms and Dynamic Verification) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 366.3433 cm
+q
+.317647 .352941 .396078 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.7 Tf 10.3 TL (Python, JavaScript, Java, Three.js, NumPy, SciPy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 353.8433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 2 Tm /F1 9 Tf 11 TL -7 0 Td (- Simulated single and double inverted pendulums with fourth-order Runge\226Kutta integration.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 341.0433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 2 Tm /F1 9 Tf 11 TL -7 0 Td (- Benchmarked PID, LQR, and MPC under noise, signal quantization, actuator deadzones, and transmission latency.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 328.2433 cm
+q
+.090196 .411765 .666667 RG
+n 8.499 .875 m 30.009 .875 l S
+n 35.013 .875 m 71.517 .875 l S
+BT 1 0 0 1 10 2 Tm -7 0 Td 11 TL /F1 9 Tf .12549 .14902 .176471 rg (- ) Tj .090196 .411765 .666667 rg (Code) Tj .12549 .14902 .176471 rg (, ) Tj .090196 .411765 .666667 rg (simulator) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 314.0433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 0 1.8 Tm /F2 9.4 Tf 11.2 TL (Vision-Language-Action Robotic Pipeline) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 302.2433 cm
+q
+.317647 .352941 .396078 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.7 Tf 10.3 TL (Python, PyTorch, OpenCV, CoppeliaSim) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 278.7433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 10 13 Tm /F1 9 Tf 11 TL -7 0 Td (- Collected 100 expert demonstrations and trained a 22.6M-parameter behavioral-cloning policy for a 6-DOF NiryoOne arm) Tj T* 7 0 Td (using dual-camera inputs and telemetry.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 265.9433 cm
+q
+.090196 .411765 .666667 RG
+n 8.499 .875 m 30.009 .875 l S
+n 35.013 .875 m 57.522 .875 l S
+BT 1 0 0 1 10 2 Tm -7 0 Td 11 TL /F1 9 Tf .12549 .14902 .176471 rg (- ) Tj .090196 .411765 .666667 rg (Code) Tj .12549 .14902 .176471 rg (, ) Tj .090196 .411765 .666667 rg (demo) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 245.9433 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 242.3433 cm
+q
+.6 w
+1 J
+.658824 .72549 .788235 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 229.1433 cm
+q
+BT 1 0 0 1 0 2 Tm 11.2 TL /F2 9.2 Tf .12549 .14902 .176471 rg (B.Tech, Computer Science and Engineering) Tj /F1 9.2 Tf (, PES University, Bengaluru) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 215.1433 cm
+q
+.12549 .14902 .176471 rg
+BT 1 0 0 1 0 2 Tm /F1 9.2 Tf 11.2 TL (2023\2262027) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 195.1433 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 2 Tm /F2 11 Tf 13 TL (SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 191.5433 cm
+q
+.6 w
+1 J
+.658824 .72549 .788235 RG
+n 0 0 m 503.9055 0 l S
+Q
+Q
+q
+1 0 0 1 45.68504 167.1433 cm
+q
+BT 1 0 0 1 0 13.2 Tm 11.2 TL /F2 9.2 Tf .12549 .14902 .176471 rg (Testing:) Tj /F1 9.2 Tf ( Functional, integration, regression, API, security, performance, boundary-value, negative and edge-case testing;) Tj T* (defect reproduction and failure analysis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 153.1433 cm
+q
+BT 1 0 0 1 0 2 Tm 11.2 TL /F2 9.2 Tf .12549 .14902 .176471 rg (Automation:) Tj /F1 9.2 Tf ( Python, Docker Compose, Jenkins, GitHub Actions, CI build gates) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 139.1433 cm
+q
+BT 1 0 0 1 0 2 Tm 11.2 TL /F2 9.2 Tf .12549 .14902 .176471 rg (Development and data:) Tj /F1 9.2 Tf ( REST APIs, PostgreSQL, SQL, Java, JavaScript, Bash, Linux) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.68504 113.9433 cm
+q
+BT 1 0 0 1 0 13.2 Tm 11.2 TL /F2 9.2 Tf .12549 .14902 .176471 rg (Robotics and controls:) Tj /F1 9.2 Tf ( STM32, ROS/ROS 2, QNX RTOS, PID control, state machines, OpenCV, YOLOv8, PyTorch,) Tj T* (CoppeliaSim) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.121569 0.305882 0.47451 rg
+BT
+/F2-0 9.2 Tf
+11.04 TL
+ET
+BT
+1 0 0 1 45 98 Tm
+(OPEN SOURCE CONTRIBUTION) Tj
+T*
+ET
+0.658824 0.72549 0.788235 RG
+0.5 w
+n
+45 93 m
+550.2756 93 l
+S
+0.12549 0.14902 0.176471 rg
+BT
+/F2-0 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 45 80 Tm
+(ros\055controls\057realtime\137tools \055 ) Tj
+T*
+ET
+0.090196 0.411765 0.666667 rg
+BT
+1 0 0 1 158.0042 80 Tm
+(PR \043677) Tj
+T*
+ET
+0.12549 0.14902 0.176471 rg
+BT
+1 0 0 1 189.9104 80 Tm
+( \050merged\051) Tj
+T*
+ET
+BT
+/F1-0 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 45 68 Tm
+(Fixed CPU\055affinity diagnostics using pthread\137setaffinity\137np\047s returned error instead of stale errno\056) Tj
+T*
+ET
+BT
+1 0 0 1 45 57 Tm
+(Added regression tests for known and fallback errors\056) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 16 0 obj
 <<
-/Author (Subham Dey) /CreationDate (D:20261223130255+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261223130255+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Subham Dey - Resume) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 17 0 obj
 <<
-/Count 1 /Kids [ 14 0 R ] /Type /Pages
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 18 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2974
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
-stream
-Gb"/(9lo&K'#!I0oOY'c1D7TD8t4#XQBP1cNYP,WbuEd+PE:GP8LP]p7oT$>pOUg!j&e4)BF\7SEE+8^+Fnq)If6kBOGuK&qEN8]cDL7)[6osIdht0[jjWjb/uC9c^MqaKrP/beJaHCcF037P4?SCk/]W!cYYUQt#JH^%Q65pR6YcT%;``Z50Q2[\>]N!6JfC*Q:F71/IQbB=_8RK\dI^5'rbRmJO2&`$%=;,o\#eDpSUQCV*%)'qZ9n.9U@F]h3B@&R_HpJf//p*NjLVK/qLQDqOjXB->W8s92qe]JqGuJ])IpLi^iGACNbq3smfonc'cLR5%pSNJHj4KGGOX8rmAL6ukiA)Ee&>=#gL1Y>*@f4$"j7OmEnt'[g]*[S9Vb]?ZOTtHm'FmZog\.PbF<h1'2,d$ku-TO4;m95:_,Z2f/W-4a&tKQho8MpHe<\r%eZsXSK.6Xj$)N!S>E&34#G.p_-/DY4]q\+?ZV`PH*:ELiqLj>G^/cHr1_HA[Unon%I"pDhVsGregDuJ@>Jk+LT,[Hb`G\0HWK#6!aHQIg,H\Y2I-(4]l*m,2QSXgLHK$:cLa7uS1aBCa>m<GT*&EE<SjEBQI2'9S>ga1RGBig'Dd@nT^OiS(`D_fg$=N&>NV;\1$@O>DPHE(Co]ag[j@crG!kUD*%>\_f?`n0m+I\OOCpUtjU5k]X?G%6hi7-s1ng*cSWtDL1qo>N8H?W<@Tpjc+;QJ1'KFrVWr"8Y.Bu"/30e&A4AV7UpC#E4MH(]NPg%*RS-lFe7*N-dVgQeL'eN@]B2W;pR:BakAeUS+0L(kk.9:+^`k#.)C4Skd>5hChkTU:YrE^T&Ec8`2n2m5a,u<a,;!d:_FEp=L;VfVrH/C<fJuh:O,RZb:I.I9BHc';H%dr+n7;#!10N-*:=+Qd\Q:g"R\eBe-&ZO,-"1,hLcog(8DOZ&j?o%=hJOq^6Rd%+k"-J']R5mu"HdlQF4=OcB"p=?`dg\Df+]`?GeNdf1ELJ>E;3)Ku<0`Yll`ZpU66t$0IJV'3i!)so!H&7*732Q.)4eX6=2;,od`*u58^1Yf7&FN1!CnAqd#"4ViQ'(#MQI;4"GT%i6kVVsNM,`!)?-#i_.^4($_7,m/9qRp-H%t,;N$s!CS+.:s,O/1K.*G3*!cM<'sOlh#8't](H!A,NeYNR/M3A=jS>o[+&.AQiWYB]Me^Yn)6qV5kn[,/oUNgUopI5];$TH`b3.pq-Lr1&+<og0'nr%*OMGVU8b71hA)A_7drHn&-H/39][0+EBF2N\`dGOO(lb`V?CXe=/J&>b-I3Z94s54_A9nnS]o>m;,OQMNCrDR*n/GCuoLR(@a)NEcgN(ua<3T6lX=D8.SeUNL=Zn"G,KC.cYe'U1J+$=$[4I&N/7i71b,WF`+i*qEG4A;rB,,G6kR&!?Ejg_p!2$[T-Dj"R^.f&-@sK:LW^d2h.G1+kKNXrGWT#q5F.$eiCOPfZ5on:hMB+T`rGc_Ib,%CQ-BOoh!H]J(jqMrS)a]K8QRT@TACo]qR9k/VLW7r0%_[AdH\Y).6&Q2-d?-<8c4P'ukN0:E-r<)!:k`akA",df`DW]=L?V=6O(f)!004(4PcZhS-)+N4]YK=5V33.\R&;CX3)>L)l;U8qGqjP(I6E"G"^6g.s*I/]Eu5=0=UIY#5)7`I/4Nn"$b\g4i2g<A9=pH_>/N^XJ?)biOouFt0]JCY(DRKn,kAiG;^c<_!/%YicZ2RZFS0l>XKe5!1,W2[Q6uL;!QXRLPA9!6-J\^K"frV-.s$"G?]b$7IZ(<fd6?BqNhB,!1a;1`5/FeRQ:S?^;V_tcY7?p5aDVPQPQg&\q8NBE`RaAUR/Bm?U#'+"?4,^%.$)N8fCC8f0Uuu6XH%O^e#a[Aa$>dH/qetq4fNGaq45<2)1:]L)<(6obA5^Wl</QXf(UAPcqGOt?=25g-SM]?7*k^R#_g':GJ??Dd0>dQTe0[L21>5prm*T>b^.Xm=^#p0&t[5=#Y)K0IH8L@g*EZHFH.hK0Bu`0#-48*,!I]!H"#>fh&jsIFTKj_\*T,L@O7>Orna@56?-oA#sNZ:Atr@]-F"Dq:b5r227oJN$*f?.b-^/AP@7?q+dg@A#%'e/L,;+<rug5li*.r0$tZJGF@"t1Nc>C(@-XoP8r^]ad4mX(Z@(j)6L6]]`q+G;0i`?9L4]tA^)tr5i+d@/AT%4592U6%$8FKQSBiL'`4C)BOg-O,2?^p#neX8tSN]l:j[CMR28*ZSZT>m"\(<0"NlE531cs+b.#/ME%nb@n7d&.@rCJ4/=D&FKPa6.2];Kf5^"1:^>1`6q+r%'5r?k-H[$jTXpC:IR(=,3g+OHHe;[i3nr3fl"mU=(&$[Hr6,]%;\_6Ik:?^BUW1?fo7oX8=7#7Rgm7DF*KF4FPO`A2<f`slC[4!>?'?_#9ojQWLoS6o9QSPe#[>ed.[6ET<+E]d:R6X<b3d\<No1LO*lp]l+W]eE5B(2B]9gb<DB/cX/a#Np9^&&'ZoJ)Dp'i5>BTFEmbe`OYeOBsM5m=^4LIk?*/`1Mb--#]DRZdQXs,ST5Z&DSBhk,5a)@oH>#N5=%XjCg4%o&9892j\N6d>hepFY/b2Ir6j^BXE,AJR/AkT]PPu<F8AY<Z[?S=E5H:\5<,6W\4]M@@7pQLJ(n+U?05-"@VMa>WD%5<NhX!8ekS_&W#$MAWq$KNY^*"^i):Z-OjH']Xh&^q'O9gKNZ%8"DrV/0>g*Q(?`eM@C'-&>IKih3S[A6)`o]G0N!VJ6GoZL"+c7%J!P*N`i&TW-9R-cB9pQd?p_Ij\!_aM@[r.4MB\a`2o/a&#L[2BneSo52MK_H0=BDo-qQ/4*e*I[A[f-2#j6Zh]"nQ),7l2`S1KK$0/k')qBjhLA[=:S'hDQ(Kf:d=e<]jj>Y!Mg1FG/GL9h46CC"P_HD]\:FDt>r"b]J2jnD:+85HZZCms7&U[.W/OEen'"(SPK0GQ~>endstream
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
 endobj
 xref
-0 19
+0 21
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000511 00000 n 
-0000000695 00000 n 
-0000000810 00000 n 
-0000000998 00000 n 
-0000001184 00000 n 
-0000001417 00000 n 
-0000001617 00000 n 
-0000001816 00000 n 
-0000002005 00000 n 
-0000002200 00000 n 
-0000002476 00000 n 
-0000002546 00000 n 
-0000002830 00000 n 
-0000002891 00000 n 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000498 00000 n 
+0000000696 00000 n 
+0000000898 00000 n 
+0000001107 00000 n 
+0000001317 00000 n 
+0000001583 00000 n 
+0000001807 00000 n 
+0000002033 00000 n 
+0000002246 00000 n 
+0000002468 00000 n 
+0000002694 00000 n 
+0000012489 00000 n 
+0000012597 00000 n 
+0000012705 00000 n 
+0000012818 00000 n 
+0000012931 00000 n 
 trailer
 <<
-/ID 
-[<3012887e5456c21561126bd7bb68e64a><3012887e5456c21561126bd7bb68e64a>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 16 0 R
-/Root 15 0 R
-/Size 19
+/Size 21
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-5957
+13047
 %%EOF
